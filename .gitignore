@@ -1,0 +1,29 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets (use env vars; see README)
+.env
+.env.local
+.env.*.local
+
+# Model weights (GitHub file limit 100MB; keep locally or use Git LFS / HF)
+*.safetensors
+*.bin
