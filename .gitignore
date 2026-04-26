@@ -23,7 +23,3 @@ Thumbs.db
 .env
 .env.local
 .env.*.local
-
-# Model weights (GitHub file limit 100MB; keep locally or use Git LFS / HF)
-*.safetensors
-*.bin
